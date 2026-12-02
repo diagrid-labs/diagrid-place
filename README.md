@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> There is no replacement.
+
 # Place
 
 ![Place web frontend](place.png)
